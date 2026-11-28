@@ -1,0 +1,41 @@
+export type Citation = { title: string; url: string; snippet?: string };
+export type Helpline = {
+  id: number;
+  name: string;
+  category: string;
+  phone_number: string;
+  department: string;
+  state: string;
+  operating_hours?: string | null;
+  official_url: string;
+  verification_status: string;
+  verified_at?: string | null;
+  coverage?: string;
+};
+export type Agency = {
+  id: number;
+  name: string;
+  slug: string;
+  category: string;
+  description: string;
+  jurisdiction: string;
+  responsibilities: string[];
+  official_url: string;
+  complaint_portal?: string | null;
+  verification_status: string;
+  verified_at?: string | null;
+  match_score?: number;
+};
+export type Article = {
+  id: number;
+  title: string;
+  slug: string;
+  category: string;
+  summary: string;
+  legal_reference: string;
+  source_url: string;
+  reviewed_at?: string;
+  content?: string;
+  practical_example?: string | null;
+  common_misunderstandings?: string[];
+};
